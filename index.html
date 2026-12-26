@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farhan Video Automation</title>
+<meta name="description" content="A personal AI-powered system that creates, stores, publishes and measures educational YouTube videos.">
+<meta name="theme-color" content="#0a1024">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Farhan Video Automation</a>
+    <nav aria-label="Main"><ul><li><a href="index.html" aria-current=page>Home</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+  <h1>Farhan Video Automation</h1>
+  <p class="lead">A personal, AI-powered system that makes short educational videos, keeps them organized in Google Drive, publishes them to YouTube and reads how they perform.</p>
+  <p class="actions"><a class="btn" href="privacy.html">Read the Privacy Policy</a><a class="btn alt" href="terms.html">Read the Terms of Service</a></p>
+</div></section>
+
+<section class="wrap block">
+  <h2>What it does</h2>
+  <p class="intro">Farhan Jarif built this app to run his own YouTube channel. It is not a public service and has no sign-up.</p>
+  <div class="grid">
+    <div class="card"><h3>Creates videos</h3><p>AI tools help research ideas, write scripts, make voiceovers and build the animation for each short video.</p></div>
+    <div class="card"><h3>Organizes files</h3><p>Finished videos and project files are uploaded to folders in Google Drive, then sorted, moved and downloaded when needed.</p></div>
+    <div class="card"><h3>Publishes to YouTube</h3><p>A daily job takes the next finished video from Drive, uploads it to the connected channel and schedules when it goes live.</p></div>
+    <div class="card"><h3>Learns from results</h3><p>It reads views, watch time and retention for the channel's videos, so the next ones can be better.</p></div>
+  </div>
+</section>
+
+<section class="wrap block" id="google">
+  <h2>How it uses Google, and why</h2>
+  <p class="intro">The app only connects after the account owner signs in on Google's own page and approves access. It never sees the Google password.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Google permissions and reasons">
+  <table>
+    <thead><tr><th scope="col">Google service</th><th scope="col">Permission</th><th scope="col">Why it is needed</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Google Drive API</th><td>See, edit, create and delete Drive files<code>drive</code></td><td>To find videos and folders the owner already has, upload finished videos, move them after posting and remove old copies.</td></tr>
+      <tr><th scope="row">YouTube Data API</th><td>View the YouTube account<code>youtube.readonly</code></td><td>To list the channel's videos and check whether an upload was processed.</td></tr>
+      <tr><th scope="row">YouTube Data API</th><td>Upload videos<code>youtube.upload</code></td><td>To publish or schedule finished videos on the connected channel.</td></tr>
+      <tr><th scope="row">YouTube Analytics API</th><td>View YouTube Analytics reports<code>yt-analytics.readonly</code></td><td>To read views, watch time, retention, likes, comment counts, shares and subscribers gained for each video.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Access can be removed at any time at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>. The <a href="privacy.html">Privacy Policy</a> explains what is stored, for how long and who can see it.</p>
+</section>
+
+<section class="wrap block" id="contact">
+  <h2>Contact</h2>
+  <p>Developer: Farhan Jarif<br>Email: <a href="mailto:jariffarhanai80@gmail.com">jariffarhanai80@gmail.com</a><br>GitHub: <a href="https://github.com/jariffarhanai80" rel="noopener">jariffarhanai80</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Farhan Video Automation</p>
+      <p>Built and run by Farhan Jarif. Not affiliated with or endorsed by Google or YouTube.</p>
+    </div>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="mailto:jariffarhanai80@gmail.com">jariffarhanai80@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
